@@ -1,0 +1,3 @@
+# ITEWS-mini-project
+AUTOMATIC FIRE DETECTION AND ALARM SYSTEM
+https://wokwi.com/projects/483387774174858241
